@@ -1,8 +1,8 @@
 class RsyncSidekick < Formula
   desc "Propagate file renames, moves, and timestamp changes before rsync"
   homepage "https://github.com/m-manu/rsync-sidekick"
-  url "https://github.com/m-manu/rsync-sidekick/archive/refs/tags/v2.10.0.tar.gz"
-  sha256 "fefdb5d11e979c7186745dc8fd1b7bed3bb84500eec3f25c6a3484500a6d7759"
+  url "https://github.com/m-manu/rsync-sidekick/archive/refs/tags/v2.11.0.tar.gz"
+  sha256 "86b1ef62483e519fdba7120e8155d68706cc5d5d99ac16d613bc8d9992478195"
   license "Apache-2.0"
   head "https://github.com/m-manu/rsync-sidekick.git", branch: "main"
 
